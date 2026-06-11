@@ -1,0 +1,22 @@
+# Go-Beacon-Sim Configuration
+
+# C2 Server Configuration
+c2:
+  url: "https://localhost:8443/beacon"
+  skip_tls_verify: true
+
+# Polling Configuration
+polling:
+  base_interval: 60s  # Base polling interval
+  jitter_percent: 0.3  # 30% jitter (±30% variation)
+
+# Traffic Profile
+profile:
+  type: "browser"  # Options: browser, apache
+  
+  # Custom headers (optional)
+  custom_headers:
+    # X-Custom-Header: "value"
+
+  # Metadata encoding header
+  metadata_header: "Cookie"  # Options: Cookie, X-Requested-With, etc.
